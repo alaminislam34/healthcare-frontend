@@ -1,0 +1,12 @@
+{
+  "workbench.colorCustomizations": {
+    "editor.background": "#0f1720",
+    "sideBar.background": "#111827",
+    "activityBar.background": "#0f1720",
+    "statusBar.background": "#0f1720",
+    "activityBar.foreground": "#2dd4bf"
+  },
+  "editor.tokenColorCustomizations": {
+    "comments": { "foreground": "#64748b" }
+  }
+}
